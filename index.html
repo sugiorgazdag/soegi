@@ -30,7 +30,7 @@ form,.col{display:flex;flex-direction:column;gap:10px}.row{display:flex;gap:8px;
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <script>
 // Isi dari Supabase: Project Settings > API (pakai anon/publishable key, BUKAN service_role)
-const URL_SB='ISI_PROJECT_URL', KEY='ISI_ANON_KEY';
+const URL_SB='https://qpdremepqajhjrcrggfv.supabase.co', KEY='sb_publishable_CepJRI810uZyiEhi1ZofmA_0s5FqDri';
 const db=supabase.createClient(URL_SB,KEY), $=id=>document.getElementById(id);
 const rp=n=>(n<0?'-':'')+'Rp'+Math.abs(n).toLocaleString('id-ID');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
